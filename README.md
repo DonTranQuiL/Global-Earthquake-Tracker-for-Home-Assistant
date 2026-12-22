@@ -14,6 +14,7 @@
 [![Code Checks](https://img.shields.io/github/actions/workflow/status/DonTranQuiL/Global-Earthquake-Tracker-for-Home-Assistant/codechecker.yml?style=for-the-badge&label=CODE%20CHECKS&color=5dbb0f)](https://github.com/DonTranQuiL/Global-Earthquake-Tracker-for-Home-Assistant/actions)
 [![Tests](https://img.shields.io/github/actions/workflow/status/DonTranQuiL/Global-Earthquake-Tracker-for-Home-Assistant/pytest.yml?style=for-the-badge&label=TESTS&color=5dbb0f)](https://github.com/DonTranQuiL/Global-Earthquake-Tracker-for-Home-Assistant/actions)
 [![HACS Validation](https://img.shields.io/github/actions/workflow/status/DonTranQuiL/Global-Earthquake-Tracker-for-Home-Assistant/hacs.yaml?style=for-the-badge&label=HACS%20VALIDATION&color=5dbb0f)](https://github.com/DonTranQuiL/Global-Earthquake-Tracker-for-Home-Assistant/actions)
+[![CodeQL](https://img.shields.io/github/actions/workflow/status/DonTranQuiL/Global-Earthquake-Tracker-for-Home-Assistant/codeql.yml?style=for-the-badge&label=CodeQL)](https://github.com/DonTranQuiL/Global-Earthquake-Tracker-for-Home-Assistant/actions/workflows/codeql.yml)
 [![pre-commit](https://img.shields.io/badge/pre--commit-enabled-5dbb0f?style=for-the-badge)](https://github.com/pre-commit/pre-commit)
 [![Ruff](https://img.shields.io/badge/code%20style-ruff-000000?style=for-the-badge)](https://github.com/astral-sh/ruff)
 [![HACS Custom](https://img.shields.io/badge/HACS-CUSTOM-ff6e27?style=for-the-badge)](https://hacs.xyz/)
@@ -247,6 +248,12 @@ entity: sensor.earthquake_tracker_<your_instance>_history_feed
 
 Click an event to see its type, depth, tsunami warning, PAGER alert level and a map link.
 
+
+## 🔒 Security & Privacy
+
+- **Automated security scanning:** Continuously scanned on every commit, pull request, and weekly schedule with [GitHub CodeQL](https://github.com/DonTranQuiL/Global-Earthquake-Tracker-for-Home-Assistant/actions/workflows/codeql.yml) and **Dependabot** vulnerability alerts.
+- **No telemetry or tracking:** This integration does not collect analytics or phone home — it only communicates with its configured data source and your local Home Assistant instance.
+- **Responsible disclosure:** Private vulnerability reporting is enabled. See [SECURITY.md](https://github.com/DonTranQuiL/Global-Earthquake-Tracker-for-Home-Assistant/security/policy) to report a security issue privately.
 
 ## 🤝 Credits
 A massive thank you to the United States Geological Survey (USGS) for providing open-access, real-time seismic telemetry to the public.
